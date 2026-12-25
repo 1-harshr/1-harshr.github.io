@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Backdrop } from "@/components/peakbud/Backdrop";
 import { Film } from "@/components/peakbud/Film";
 import { InstagramIcon, YouTubeIcon } from "@/components/peakbud/icons";
+import { Loader } from "@/components/peakbud/Loader";
 import { LoopVideo } from "@/components/peakbud/LoopVideo";
 import { Shell } from "@/components/peakbud/Shell";
 import { peakbud } from "@/content/peakbud";
@@ -24,6 +25,7 @@ export const metadata: Metadata = {
 export default function PeakBud() {
   return (
     <Shell className="pb-home">
+      <Loader />
       <main>
         <section className="pb-hero">
           <Backdrop />

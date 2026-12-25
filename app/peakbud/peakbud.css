@@ -99,6 +99,20 @@
 }
 @media (max-width:759px){.pb-film-box{border-radius:18px}}
 
+/* Loading: the hiker climbs the ridge as the page arrives. The animation lifts the cover by itself if scripts never run. */
+@property --climbed{syntax:"<number>";inherits:true;initial-value:0}
+@property --set-off{syntax:"<number>";inherits:true;initial-value:0}
+.pb-load{--way:max(var(--set-off),var(--climbed));transition:--climbed .7s ease-out;position:fixed;inset:0;z-index:10;display:grid;place-content:center;justify-items:center;gap:20px;background:#1f4d3a;color:#fff;animation:pb-load-give-up 0s 8s forwards,pb-load-set-off 4s ease-out forwards}
+.pb-load[data-leaving]{opacity:0;pointer-events:none;transition:opacity .45s ease,--climbed .7s ease-out}
+@keyframes pb-load-set-off{to{--set-off:.5}}
+@keyframes pb-load-give-up{to{visibility:hidden}}
+.pb svg.pb-load-scene{width:min(300px,72vw);height:auto;overflow:visible}
+.pb-load-scene>path{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.pb-load-scene>.pb-load-ridge{stroke:#3a8a66}
+.pb-load-scene>.pb-load-route{stroke:#a1d4b7;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--way))}
+.pb-load-hiker{offset-path:path("M12 138 70 102 104 118 196 46");offset-rotate:0deg;offset-distance:calc(var(--way)*100%)}
+@media (prefers-reduced-motion:reduce){.pb-load{--way:1}}
+
 /* Privacy policy: one readable column */
 .pb-policy{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,56px) var(--pad) 0}
 .pb-policy h1{font-size:clamp(2.25rem,6vw,2.8rem);max-width:none}
