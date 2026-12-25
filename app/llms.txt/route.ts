@@ -19,7 +19,7 @@ export function GET() {
     "",
     "## Projects",
     "",
-    ...projects.map((p) => `- [${p.name}](${p.repo}) (${p.platforms}): ${p.description}`),
+    ...projects.map((p) => `- [${p.name}](${p.page ? profile.url + p.page : p.repo}) (${p.platforms}): ${p.description}`),
     "",
     "## Stack",
     "",

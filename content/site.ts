@@ -11,6 +11,8 @@ export type Job = {
 export type Project = {
   name: string;
   repo: string;
+  /** The project's own page on this site; its entry opens this instead of the repo. */
+  page?: string;
   platforms: string;
   description: string;
   tools?: string;
@@ -94,6 +96,7 @@ export const projects: Project[] = [
   {
     name: "PeakBud",
     repo: `${gh}/PeakBud`,
+    page: "/peakbud/",
     platforms: "Android",
     description:
       "A hiking companion that tells you which mountain you’re looking at, using local elevation and peak data through the camera.",
