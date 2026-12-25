@@ -31,7 +31,9 @@ export default function DesiCrics() {
               <a className="dc-button" href={desicrics.repo} target="_blank" rel="noopener noreferrer">
                 See the code on GitHub
               </a>
-              <p className="dc-note">An Android app. It isn’t on Google Play yet.</p>
+              <p className="dc-note">
+                It isn’t on Google Play yet, but you can <a href={desicrics.apk}>download it for Android (APK)</a>.
+              </p>
             </div>
             <Phone
               first

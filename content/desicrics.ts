@@ -6,6 +6,8 @@ export const desicrics = {
   privacy: "https://desicrics-api.desicrics-proxy.workers.dev/privacy",
   description: "Score, follow and run local cricket, from gully games to weekend leagues. Free, with no ads.",
   repo: "https://github.com/1-harshr/DesiCrics",
+  /** The newest GitHub release's file, so this never needs changing. */
+  apk: "https://github.com/1-harshr/DesiCrics/releases/latest/download/DesiCrics.apk",
   steps: [
     {
       name: "Score every ball",
