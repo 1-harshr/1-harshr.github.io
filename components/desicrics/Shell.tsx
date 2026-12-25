@@ -38,7 +38,7 @@ export function Shell({ children, className = "" }: { children: React.ReactNode;
         <div>
           <Brand />
           <nav aria-label="More">
-            <Link href={desicrics.privacyPath}>Privacy policy</Link>
+            <a href={desicrics.privacy} {...external}>Privacy policy</a>
             <a href={desicrics.repo} {...external}>
               Source code
             </a>

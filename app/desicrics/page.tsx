@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Over } from "@/components/desicrics/Over";
 import { Phone } from "@/components/desicrics/Phone";
 import { Shell } from "@/components/desicrics/Shell";
@@ -97,7 +96,7 @@ export default function DesiCrics() {
             </p>
             <p>
               Scoring needs an account and an internet connection. The{" "}
-              <Link href={desicrics.privacyPath}>privacy policy</Link> says what is kept and who can see it.
+              <a href={desicrics.privacy} target="_blank" rel="noopener noreferrer">privacy policy</a> says what is kept and who can see it.
             </p>
           </section>
           <section>

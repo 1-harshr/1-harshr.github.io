@@ -14,6 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
       images: [`${profile.url}${profile.photo.src}`],
     },
-    ...[peakbud.path, peakbud.privacyPath, desicrics.path, desicrics.privacyPath].map((path) => ({ url: `${profile.url}${path}`, lastModified: new Date() })),
+    ...[peakbud.path, peakbud.privacyPath, desicrics.path].map((path) => ({ url: `${profile.url}${path}`, lastModified: new Date() })),
   ];
 }

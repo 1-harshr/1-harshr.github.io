@@ -80,27 +80,3 @@
   .dc-row{grid-template-columns:1fr 1fr;align-items:center;gap:clamp(40px,8vw,120px)}
   .dc-flip>div:first-child{order:1}
 }
-
-/* Privacy policy: one readable column */
-.dc-policy{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,56px) var(--pad) 0}
-.dc-policy h1{font-size:clamp(2.75rem,7vw,3.5rem);max-width:none}
-.dc-policy h2{margin:1.7em 0 .4em;font-size:1.75rem}
-.dc-policy p,.dc-policy ul{margin:0 0 1em}
-.dc-policy ul{padding-left:1.3em}
-.dc-policy li{margin-bottom:.5em}
-.dc-policy b{font-weight:600}
-.dc-policy .dc-date{color:var(--muted);margin-top:10px}
-.dc-short{background:var(--surface);border-left:6px solid var(--gold);border-radius:6px 20px 20px 6px;padding:22px 24px 8px;margin-top:28px}
-.dc-table{overflow-x:auto;margin:0 0 1em}
-.dc-table table{border-collapse:collapse;width:100%;min-width:560px}
-.dc-table th,.dc-table td{text-align:left;vertical-align:top;padding:12px 18px 12px 0;border-bottom:1px solid var(--line)}
-.dc-table th{font-weight:600}
-@media (max-width:620px){
-  .dc-table table{min-width:0}
-  .dc-table table,.dc-table tbody,.dc-table tr,.dc-table td{display:block}
-  .dc-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-  .dc-table tr{padding:16px 0;border-bottom:1px solid var(--line)}
-  .dc-table td{padding:0;border:0;color:var(--muted);overflow-wrap:anywhere}
-  .dc-table td:first-child{color:var(--ink);font-weight:600;margin-bottom:4px}
-  .dc-table td[data-label]::before{content:attr(data-label) ": ";color:var(--ink)}
-}

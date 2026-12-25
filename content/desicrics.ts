@@ -1,8 +1,9 @@
-// Words and links for DesiCrics's page and privacy policy (/desicrics and /desicrics/privacy).
+// Words and links for DesiCrics's page (/desicrics).
 
 export const desicrics = {
   path: "/desicrics/",
-  privacyPath: "/desicrics/privacy/",
+  /** The one official policy, kept with the app (web/public/privacy.html in its repo). */
+  privacy: "https://desicrics-api.desicrics-proxy.workers.dev/privacy",
   description: "Score, follow and run local cricket, from gully games to weekend leagues. Free, with no ads.",
   repo: "https://github.com/1-harshr/DesiCrics",
   steps: [
@@ -31,6 +32,4 @@ export const desicrics = {
     },
     { what: "City names", who: [{ name: "GeoNames", href: "https://www.geonames.org/" }] },
   ],
-  /** Shown in the policy; change it whenever the policy changes. */
-  policyDate: "25 December 2026",
 };
