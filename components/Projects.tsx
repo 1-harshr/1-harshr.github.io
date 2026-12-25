@@ -8,7 +8,7 @@ export function Projects() {
         <ul className="work">
           {projects.map((p) => (
             <li key={p.name} className={p.featured ? "feature" : undefined}>
-              <a href={p.page ?? p.repo} {...(p.page ? {} : { target: "_blank", rel: "noopener noreferrer" })}>
+              <a href={p.page ?? p.live ?? p.repo} {...(p.page ? {} : { target: "_blank", rel: "noopener noreferrer" })}>
                 <h3>{p.name}</h3>
                 <span className="plat">{p.platforms}</span>
                 <p>{p.description}</p>

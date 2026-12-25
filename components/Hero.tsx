@@ -1,8 +1,8 @@
 import Image from "next/image";
-import { poems, profile } from "@/content/site";
+import { poems, profile, testimonials } from "@/content/site";
 
-const nav = ["work", "projects", "about", "travel", "writing", "poetry", "random", "contact"].filter(
-  (item) => item !== "poetry" || poems.length > 0,
+const nav = ["work", "projects", "testimonials", "about", "travel", "writing", "poetry", "random", "contact"].filter(
+  (item) => (item !== "poetry" || poems.length > 0) && (item !== "testimonials" || testimonials.length > 0),
 );
 
 export function Hero() {

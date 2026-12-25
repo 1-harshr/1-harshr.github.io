@@ -13,10 +13,17 @@ export type Project = {
   repo: string;
   /** The project's own page on this site; its entry opens this instead of the repo. */
   page?: string;
+  /** Live site hosted elsewhere; its entry opens this instead of the repo. */
+  live?: string;
   platforms: string;
   description: string;
   tools?: string;
   featured?: boolean;
+};
+
+export type Testimonial = {
+  quote: string;
+  by: string;
 };
 
 export type TravelPhoto = {
@@ -86,6 +93,14 @@ const gh = "https://github.com/1-harshr";
 
 export const projects: Project[] = [
   {
+    name: "Grasslands Resort",
+    repo: `${gh}/grasslandresortWebsite`,
+    live: "https://grasslandresort.com/",
+    platforms: "Web",
+    description:
+      "The website for my brother’s resort beside Kaziranga National Park, with an interactive 3D tour guests can explore in their browser.",
+  },
+  {
     name: "DesiCrics",
     repo: `${gh}/DesiCrics`,
     platforms: "Android, Backend",
@@ -154,6 +169,15 @@ export const projects: Project[] = [
     platforms: "Android",
     description:
       "Connects property owners with their tenants, from listings to day-to-day communication.",
+  },
+];
+
+// The section and its nav link show up once there's at least one.
+export const testimonials: Testimonial[] = [
+  {
+    quote:
+      "We wanted guests to get a real feel for our resort before they arrive. Harsh built us a website with an interactive 3D tour, where you can go from the front lawn to the rooms, the pool and the event lawn, right in your browser. It shows the place in a way photos alone can’t. I’m really happy with how it turned out.",
+    by: "Owner, Grasslands Resort, Kaziranga",
   },
 ];
 

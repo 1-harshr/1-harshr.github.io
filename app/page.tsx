@@ -3,6 +3,7 @@ import { Socials } from "@/components/Socials";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Work } from "@/components/Work";
 import { Projects } from "@/components/Projects";
+import { Testimonials } from "@/components/Testimonials";
 import { About } from "@/components/About";
 import { Stack } from "@/components/Stack";
 import { Travel } from "@/components/Travel";
@@ -43,6 +44,7 @@ export default function Home() {
       <About />
       <Work />
       <Projects />
+      <Testimonials />
       <Stack />
       <Travel />
       <Writing />
