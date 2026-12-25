@@ -103,6 +103,7 @@ export const projects: Project[] = [
   {
     name: "DesiCrics",
     repo: `${gh}/DesiCrics`,
+    page: "/desicrics/",
     platforms: "Android, Backend",
     description:
       "A replica of CricHeros, free of cost and ad-free, built in Kotlin Multiplatform. Deployed via Render.",

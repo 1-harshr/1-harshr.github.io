@@ -1,0 +1,106 @@
+/* DesiCrics's own pages. Colours are the app's: LightDesiColors, DarkDesiColors and the share pictures' gold in Color.kt. */
+.dc{
+  --bg:#f7f7f1;--surface:#fff;--ink:#14241b;--muted:#596a5e;--line:#e1e7dc;--brand:#087647;--turf:#064b35;--gold:#f2b630;
+  --four:#2459d6;--six:#6d3bd8;--wicket:#d22f3b;--extra:#f2b630;
+  --pad:clamp(20px,5vw,48px);
+  min-height:100svh;background:var(--bg);color:var(--ink);
+  font-family:var(--font-dc-body),system-ui,sans-serif;font-size:1.0625rem;font-weight:400;line-height:1.55;letter-spacing:0;overflow-x:clip;
+}
+:root[data-theme="dark"] .dc{--bg:#0d1712;--surface:#17241c;--ink:#f1f5ed;--muted:#aabcae;--line:#304337;--brand:#68d49a}
+.dc h1,.dc h2{font-family:var(--font-dc-display),"Arial Narrow",sans-serif;font-weight:700;letter-spacing:0;margin:0;text-wrap:balance}
+.dc h2{font-size:2.125rem;line-height:1.1}
+.dc p{margin:0}
+.dc a:not([class]){color:inherit}
+.dc :focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.dc svg{width:24px;height:24px;flex:none}
+
+.dc-bar{display:flex;align-items:center;justify-content:space-between;max-width:1280px;margin:0 auto;padding:14px var(--pad)}
+.dc-brand{display:flex;align-items:center;gap:12px;font-family:var(--font-dc-display),"Arial Narrow",sans-serif;font-size:1.625rem;font-weight:700;text-decoration:none;color:inherit}
+.dc-brand img{width:40px;height:40px}
+.dc-bar nav{margin-right:-12px}
+.dc-bar nav a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%}
+.dc-bar nav a:hover{background:color-mix(in srgb,currentColor 9%,transparent)}
+
+/* The top of the page is a cricket ground from above: mown stripes, as on the app's result pictures, and the boundary. */
+.dc-home>.dc-bar{position:relative;z-index:2;color:#fff}
+.dc-hero{position:relative;margin-top:-76px;padding:0;color:#fff;overflow:clip;background:repeating-linear-gradient(90deg,#064b35 0 clamp(56px,8.4vw,120px),#0a573e 0 clamp(112px,16.8vw,240px))}
+.dc-hero::before{content:"";position:absolute;left:100%;top:50%;width:max(900px,96vw);aspect-ratio:1.18;border:3px solid #ffffff24;border-radius:50%;transform:translate(-50%,-50%)}
+.dc-hero :focus-visible,.dc-home>.dc-bar :focus-visible,.dc-foot :focus-visible{outline-color:var(--gold)}
+.dc-hero-in{position:relative;display:grid;gap:48px;justify-items:center;max-width:1280px;margin:0 auto;padding:116px var(--pad) 64px}
+.dc-hero-text{justify-self:start}
+.dc h1{font-size:clamp(3.25rem,7.6vw,6rem);line-height:.98;max-width:11ch}
+.dc-hero-text>p:not(.dc-note){margin-top:20px;font-size:1.25rem;color:#dcebe2;max-width:32ch}
+.dc-over{display:flex;gap:min(8px,1.6vw);margin-top:28px}
+.dc-ball{display:grid;place-items:center;width:min(40px,10.5vw);aspect-ratio:1;border-radius:50%;border:1.5px solid #ffffff59;background:#04382780;font-family:var(--font-dc-display),sans-serif;font-size:1.25rem;font-weight:700;line-height:1}
+.dc-four{background:var(--four);border-color:var(--four)}
+.dc-six{background:var(--six);border-color:var(--six)}
+.dc-wicket{background:var(--wicket);border-color:var(--wicket)}
+.dc-extra{border-color:var(--extra);color:var(--extra);font-size:1rem}
+.dc-button{display:inline-flex;align-items:center;min-height:56px;margin-top:32px;padding:0 28px;border-radius:28px;background:var(--gold);color:#231a02;font-weight:600;text-decoration:none}
+.dc-button:hover{background:#ffcb55}
+.dc .dc-note{margin-top:14px;font-size:.9375rem;color:#ffffffd1}
+@media (prefers-reduced-motion:no-preference){
+  .dc-ball{animation:dc-bowl .45s cubic-bezier(.2,.8,.3,1) both}
+  @keyframes dc-bowl{from{opacity:0;transform:translateX(36px)}}
+}
+
+/* An Android phone, drawn around real screenshots of the app */
+.dc-phone{width:min(300px,78vw);padding:8px;border-radius:44px;background:#08100c;box-shadow:0 0 0 1.5px #3d5146,0 24px 56px #03150d80}
+.dc-phone img{display:block;width:100%;height:auto;border-radius:36px}
+
+.dc-part{max-width:1280px;margin:0 auto;padding:clamp(64px,9vw,120px) var(--pad) 0}
+.dc-part p{color:var(--muted);max-width:52ch}
+.dc-steps{display:grid;gap:36px clamp(32px,5vw,72px)}
+.dc-steps p{margin-top:10px}
+
+.dc-row{display:grid;gap:40px;justify-items:center}
+.dc-row>div:first-child{justify-self:start}
+.dc-row p,.dc-auction p,.dc-end p{margin-top:14px}
+.dc-row h2,.dc-auction h2{font-size:clamp(2.375rem,4.4vw,3.5rem);line-height:1.02}
+.dc-row p,.dc-auction p{font-size:1.125rem}
+.dc-auction img{display:block;width:100%;height:auto;margin-top:32px;border-radius:clamp(12px,2vw,24px);box-shadow:0 0 0 1px var(--line)}
+
+.dc-end{display:grid;gap:56px clamp(40px,7vw,104px)}
+.dc-end section{padding:0}
+.dc-end dl{margin:8px 0 0}
+.dc-end dl>div{display:grid;grid-template-columns:7.5rem 1fr;gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.dc-end dt{font-weight:600}
+.dc-end dd{display:flex;flex-wrap:wrap;gap:4px 20px;margin:0;color:var(--muted)}
+.dc-end .dc-small{font-size:.9375rem}
+
+.dc-foot{display:block;margin-top:clamp(64px,9vw,112px);padding:0;border:0;background:var(--turf);color:#fff;font-size:1rem}
+.dc-foot>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 40px;max-width:1280px;margin:0 auto;padding:28px var(--pad)}
+.dc-foot nav{display:flex;flex-wrap:wrap;gap:0 28px}
+.dc-foot nav a{padding:12px 0}
+
+@media (min-width:760px){
+  .dc-steps{grid-template-columns:repeat(3,1fr)}
+  .dc-end{grid-template-columns:1fr 1fr}
+  .dc-hero-in{grid-template-columns:1fr auto;align-items:center;justify-items:end;min-height:min(100svh,880px);padding-block:108px 64px;padding-right:calc(var(--pad) + 4vw)}
+  .dc-row{grid-template-columns:1fr 1fr;align-items:center;gap:clamp(40px,8vw,120px)}
+  .dc-flip>div:first-child{order:1}
+}
+
+/* Privacy policy: one readable column */
+.dc-policy{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,56px) var(--pad) 0}
+.dc-policy h1{font-size:clamp(2.75rem,7vw,3.5rem);max-width:none}
+.dc-policy h2{margin:1.7em 0 .4em;font-size:1.75rem}
+.dc-policy p,.dc-policy ul{margin:0 0 1em}
+.dc-policy ul{padding-left:1.3em}
+.dc-policy li{margin-bottom:.5em}
+.dc-policy b{font-weight:600}
+.dc-policy .dc-date{color:var(--muted);margin-top:10px}
+.dc-short{background:var(--surface);border-left:6px solid var(--gold);border-radius:6px 20px 20px 6px;padding:22px 24px 8px;margin-top:28px}
+.dc-table{overflow-x:auto;margin:0 0 1em}
+.dc-table table{border-collapse:collapse;width:100%;min-width:560px}
+.dc-table th,.dc-table td{text-align:left;vertical-align:top;padding:12px 18px 12px 0;border-bottom:1px solid var(--line)}
+.dc-table th{font-weight:600}
+@media (max-width:620px){
+  .dc-table table{min-width:0}
+  .dc-table table,.dc-table tbody,.dc-table tr,.dc-table td{display:block}
+  .dc-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .dc-table tr{padding:16px 0;border-bottom:1px solid var(--line)}
+  .dc-table td{padding:0;border:0;color:var(--muted);overflow-wrap:anywhere}
+  .dc-table td:first-child{color:var(--ink);font-weight:600;margin-bottom:4px}
+  .dc-table td[data-label]::before{content:attr(data-label) ": ";color:var(--ink)}
+}
