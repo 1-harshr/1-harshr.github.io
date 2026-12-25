@@ -15,6 +15,12 @@ export const peakbud = {
   /** Play invites testers by their Google account, so the email asks for it. */
   /** Anyone can join: first the testers' group, then the test itself on Google Play. */
   join: { group: "https://groups.google.com/g/peakbud-testers", optIn: "https://play.google.com/apps/testing/com.harsh.peakbud" },
+  /** The newest GitHub release's files, so these never need changing. The IPA is unsigned: people sign it themselves. */
+  downloads: {
+    apk: "https://github.com/1-harshr/PeakBud/releases/latest/download/PeakBud.apk",
+    ipa: "https://github.com/1-harshr/PeakBud/releases/latest/download/PeakBud-unsigned.ipa",
+    ipaHelp: "https://github.com/1-harshr/PeakBud/blob/main/docs/releasing.md#installing-on-an-iphone",
+  },
   /** The app's own tutorial, in its own words (tutorial_* in the app's strings.xml). */
   steps: [
     {

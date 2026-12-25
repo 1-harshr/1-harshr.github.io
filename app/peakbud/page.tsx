@@ -46,6 +46,14 @@ export default function PeakBud() {
                 </a>{" "}
                 on Google Play with the same account.
               </p>
+              <p className="pb-join">
+                Or download it yourself: <a href={peakbud.downloads.apk}>Android (APK)</a> or{" "}
+                <a href={peakbud.downloads.ipa}>iPhone (IPA)</a>. The iPhone file{" "}
+                <a href={peakbud.downloads.ipaHelp} target="_blank" rel="noopener noreferrer">
+                  needs signing first
+                </a>
+                .
+              </p>
             </div>
             <LoopVideo
               className="pb-phone"
