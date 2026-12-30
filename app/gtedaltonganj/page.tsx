@@ -51,6 +51,17 @@ export default function GteDaltonganj() {
                 Watch the video
               </a>
             </div>
+            <p className="gd-test">
+              Testing the game?{" "}
+              <a href={game.join.group} {...external}>
+                Join the group
+              </a>
+              , then{" "}
+              <a href={game.join.optIn} {...external}>
+                become a tester
+              </a>
+              .
+            </p>
           </div>
         </section>
 
