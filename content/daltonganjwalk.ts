@@ -1,4 +1,4 @@
-// Words and links for Daltonganj Walk's privacy policy (/daltonganjwalk/privacy).
+// Words and links for GTE Daltonganj's privacy policy (/daltonganjwalk/privacy, from its earlier name, Daltonganj Walk).
 
 export const daltonganjwalk = {
   /** Not under /daltonganj-walk/: GitHub Pages serves the daltonganj-walk repo's own site there. */

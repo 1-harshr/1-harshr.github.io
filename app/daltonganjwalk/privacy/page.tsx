@@ -5,20 +5,20 @@ import { daltonganjwalk } from "@/content/daltonganjwalk";
 import { contact, profile } from "@/content/site";
 import "./privacy.css";
 
-const title = "Daltonganj Walk privacy policy";
-const description = "Daltonganj Walk is an offline game. It doesn’t collect or send your data.";
+const title = "GTE Daltonganj privacy policy";
+const description = "GTE Daltonganj is an offline game. It doesn’t collect or send your data.";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: daltonganjwalk.privacyPath },
-  openGraph: { type: "website", url: daltonganjwalk.privacyPath, siteName: "Daltonganj Walk", title, description },
+  openGraph: { type: "website", url: daltonganjwalk.privacyPath, siteName: "GTE Daltonganj", title, description },
   twitter: { card: "summary", title, description },
 };
 
 // Keep in step with the game: its Android permissions, and what its save holds.
 export default function Privacy() {
-  const mail = <a href={`mailto:${contact.email}?subject=Daltonganj%20Walk%20privacy`}>{contact.email}</a>;
+  const mail = <a href={`mailto:${contact.email}?subject=GTE%20Daltonganj%20privacy`}>{contact.email}</a>;
   return (
     <div className="wrap dw-policy">
       <div className="topbar">
@@ -28,20 +28,20 @@ export default function Privacy() {
         <ThemeToggle />
       </div>
       <main>
-        <h1>Privacy policy</h1>
+        <h1>GTE Daltonganj privacy policy</h1>
         <p className="dw-date">
-          This policy covers Daltonganj Walk for Android, listed on Google Play as “GTE Daltonganj”
-          (com.harsh.gtedaltonganj). Effective {daltonganjwalk.policyDate}.
+          This policy covers GTE Daltonganj for Android (com.harsh.gtedaltonganj), earlier called “Daltonganj Walk”.
+          Effective {daltonganjwalk.policyDate}.
         </p>
 
         <p className="dw-short">
-          <b>In short:</b> Daltonganj Walk is a single-player game that works offline. It doesn’t collect your data or
+          <b>In short:</b> GTE Daltonganj is a single-player game that works offline. It doesn’t collect your data or
           send it to me or anyone else. Your progress is saved on your phone.
         </p>
 
         <h2>Who this is from</h2>
         <p>
-          Daltonganj Walk is made by {profile.firstName} {profile.lastName}, an independent developer in India. For
+          GTE Daltonganj is made by {profile.firstName} {profile.lastName}, an independent developer in India. For
           anything about privacy, write to {mail}.
         </p>
 
