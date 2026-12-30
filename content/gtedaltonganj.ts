@@ -7,8 +7,7 @@ export const gtedaltonganj = {
   /** The vertical video on the page, and the longer trailer it links to. */
   short: "WJQ1fYDp6Mw",
   trailer: "https://www.youtube.com/watch?v=1lSPbzkefcg",
-  /** Fill this in when the game is live on Google Play; the page's main button then opens it. */
-  play: "",
+  play: "https://play.google.com/store/apps/details?id=com.harsh.gtedaltonganj",
   /** Shown as the game's own road signs. */
   places: [
     { hi: "डालटनगंज रेलवे स्टेशन", en: "Railway Station", src: "station", alt: "The station’s front with its red DALTONGANJ sign, and autos waiting outside" },

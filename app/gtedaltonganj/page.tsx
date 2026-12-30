@@ -3,9 +3,10 @@ import { Mukta } from "next/font/google";
 import Link from "next/link";
 import { Short } from "@/components/gtedaltonganj/Short";
 import { LoopVideo } from "@/components/peakbud/LoopVideo";
+import { PlayStoreIcon } from "@/components/peakbud/icons";
 import { daltonganjwalk } from "@/content/daltonganjwalk";
 import { gtedaltonganj as game } from "@/content/gtedaltonganj";
-import { contact, profile } from "@/content/site";
+import { profile } from "@/content/site";
 import "./gtedaltonganj.css";
 
 // One family for both scripts, as on the town's own signs.
@@ -46,16 +47,13 @@ export default function GteDaltonganj() {
             </p>
             <p>Walk, cycle and drive an auto through the streets of Daltonganj, Jharkhand.</p>
             <div className="gd-act">
-              {game.play ? (
-                <a className="gd-button" href={game.play} {...external}>
-                  Get it on Google Play
-                </a>
-              ) : (
-                <a className="gd-button" href="#video">
-                  Watch the video
-                </a>
-              )}
-              {!game.play && <span>Coming to Google Play for Android</span>}
+              <a className="gd-button" href={game.play} {...external}>
+                <PlayStoreIcon />
+                Get it on Google Play
+              </a>
+              <a className="gd-button gd-second" href="#video">
+                Watch the video
+              </a>
             </div>
           </div>
         </section>
@@ -117,12 +115,10 @@ export default function GteDaltonganj() {
           <div>
             <h2>Made for your phone</h2>
             <p>The game works offline. It has no ads, no account and nothing to buy.</p>
-            {!game.play && (
-              <p>
-                Want to try it before it’s out?{" "}
-                <a href={`mailto:${contact.email}?subject=GTE%20Daltonganj%20early%20test`}>Email me about testing it</a>. You’ll need an Android phone.
-              </p>
-            )}
+            <a className="gd-button" href={game.play} {...external}>
+              <PlayStoreIcon />
+              Get it on Google Play
+            </a>
             <p className="gd-small">
               This is an unofficial fan project, not connected with any shop, organisation or authority shown in it. Many buildings, shop names,
               characters and stories are invented. Map data ©{" "}

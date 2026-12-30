@@ -23,9 +23,13 @@
 .gd-hero h1 img{width:min(560px,82vw);height:auto;margin-left:max(-20px,-2.9vw)}
 .gd-hero p{margin-top:8px;font-size:clamp(1.125rem,2vw,1.375rem);max-width:36ch}
 .gd-hero .gd-hi{margin-top:18px;font-size:clamp(1.5rem,3.4vw,2.125rem);font-weight:600;line-height:1.3}
-.gd-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:26px}
+.gd-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:26px}
 .gd-button{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;border-radius:8px;background:var(--sun);color:#2a1a00;font-weight:600;text-decoration:none}
 .gd-button:hover{background:#ffc565}
+.gd-button svg{width:22px;height:22px;margin-right:10px}
+.gd-second{background:#0c121880;color:#fff;box-shadow:inset 0 0 0 2px #ffffffb3}
+.gd-second:hover{background:#0c1218cc}
+.gd-end .gd-button{margin-top:26px}
 
 .gd-part{max-width:1320px;margin:0 auto;padding:clamp(72px,10vw,136px) var(--pad) 0}
 .gd .gd-part{padding-top:clamp(72px,10vw,136px)}
