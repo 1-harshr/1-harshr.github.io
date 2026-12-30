@@ -1,16 +1,12 @@
 import type { Metadata } from "next";
-import { Mukta } from "next/font/google";
 import Link from "next/link";
+import { mukta } from "@/components/gtedaltonganj/font";
 import { Short } from "@/components/gtedaltonganj/Short";
 import { LoopVideo } from "@/components/peakbud/LoopVideo";
 import { PlayStoreIcon } from "@/components/peakbud/icons";
-import { daltonganjwalk } from "@/content/daltonganjwalk";
 import { gtedaltonganj as game } from "@/content/gtedaltonganj";
 import { profile } from "@/content/site";
 import "./gtedaltonganj.css";
-
-// One family for both scripts, as on the town's own signs.
-const mukta = Mukta({ subsets: ["latin", "devanagari"], weight: ["400", "600", "800"], variable: "--font-mukta", display: "swap" });
 
 const title = "GTE Daltonganj: an open-world game set in Daltonganj";
 const share = { url: "/gtedaltonganj/share.jpg", width: 1200, height: 630, alt: "GTE Daltonganj, over the town’s rooftops at sunset" };
@@ -128,7 +124,7 @@ export default function GteDaltonganj() {
               .
             </p>
             <nav aria-label="More">
-              <Link href={daltonganjwalk.privacyPath}>Privacy policy</Link>
+              <Link href={game.privacyPath}>Privacy policy</Link>
               <Link href="/">
                 Made by {profile.firstName} {profile.lastName}
               </Link>

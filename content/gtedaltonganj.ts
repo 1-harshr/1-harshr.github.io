@@ -1,7 +1,11 @@
-// Words and links for GTE Daltonganj's page (/gtedaltonganj). Its privacy policy is in content/daltonganjwalk.ts.
+// Words and links for GTE Daltonganj's page (/gtedaltonganj) and its privacy policy.
 
 export const gtedaltonganj = {
   path: "/gtedaltonganj/",
+  /** The game itself opens /daltonganjwalk/privacy/, which redirects here. */
+  privacyPath: "/gtedaltonganj/privacy/",
+  /** Shown in the policy; change it whenever the policy changes. */
+  policyDate: "30 December 2026",
   description:
     "An open-world Android game set in Daltonganj, Jharkhand. Walk, cycle or drive an auto through the town. It works offline, with no ads.",
   /** The vertical video on the page, and the longer trailer it links to. */

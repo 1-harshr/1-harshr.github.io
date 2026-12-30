@@ -67,6 +67,23 @@
 .gd-end nav{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:16px;font-size:1rem}
 .gd-end nav a{padding:12px 0}
 
+/* The privacy policy */
+.gd-top,.gd-policy,.gd-foot{max-width:800px;margin:0 auto;padding:0 var(--pad)}
+.gd-top{padding-top:18px}
+.gd-top a{display:inline-flex;align-items:center;gap:12px;font-size:1.25rem;font-weight:800;text-decoration:none}
+.gd-top img{width:44px;height:44px;border-radius:10px}
+.gd-policy h1.gd-sign{position:static;justify-items:start;width:fit-content;margin:clamp(36px,7vw,64px) 0 0;padding:16px 28px 14px;border-radius:10px;font-size:clamp(1.25rem,3vw,1.5rem);line-height:1.25}
+.gd-policy h1.gd-sign span:first-child{font-size:clamp(2rem,6vw,2.75rem);font-weight:800}
+.gd-policy h2{margin:1.5em 0 .35em;font-size:1.625rem;line-height:1.2}
+.gd-policy p,.gd-policy ul{max-width:62ch;margin:0 0 .8em}
+.gd-policy ul{padding-left:1.3em}
+.gd-policy li{margin-bottom:.35em}
+.gd-policy a{overflow-wrap:anywhere}
+.gd-policy .gd-date{margin-top:22px;color:var(--muted);font-size:1rem}
+.gd-policy .gd-brief{margin-top:24px;font-size:1.3125rem;line-height:1.5}
+.gd .gd-foot{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:48px;padding-top:16px;padding-bottom:32px;border:0;color:inherit;font-size:1rem;justify-content:flex-start}
+.gd-foot a{padding:12px 0}
+
 @media (min-width:760px){
   .gd-watch{grid-template-columns:auto 1fr;align-items:center;gap:clamp(48px,8vw,120px)}
   .gd-short{width:min(380px,40vw)}
