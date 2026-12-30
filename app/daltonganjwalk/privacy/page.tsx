@@ -30,7 +30,8 @@ export default function Privacy() {
       <main>
         <h1>Privacy policy</h1>
         <p className="dw-date">
-          Daltonganj Walk for Android (com.harsh.gtedaltonganj). Effective {daltonganjwalk.policyDate}.
+          This policy covers Daltonganj Walk for Android, listed on Google Play as “GTE Daltonganj”
+          (com.harsh.gtedaltonganj). Effective {daltonganjwalk.policyDate}.
         </p>
 
         <p className="dw-short">
