@@ -12,6 +12,8 @@ export const gtedaltonganj = {
   short: "WJQ1fYDp6Mw",
   trailer: "https://www.youtube.com/watch?v=1lSPbzkefcg",
   play: "https://play.google.com/store/apps/details?id=com.harsh.gtedaltonganj",
+  /** Testers join the group first, then the test itself on Google Play. */
+  join: { group: "https://groups.google.com/g/gte-daltonganj-testers", optIn: "https://play.google.com/apps/testing/com.harsh.gtedaltonganj" },
   /** Shown as the game's own road signs. */
   places: [
     { hi: "डालटनगंज रेलवे स्टेशन", en: "Railway Station", src: "station", alt: "The station’s front with its red DALTONGANJ sign, and autos waiting outside" },

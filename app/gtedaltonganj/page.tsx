@@ -115,6 +115,17 @@ export default function GteDaltonganj() {
               <PlayStoreIcon />
               Get it on Google Play
             </a>
+            <h3>Try new versions first</h3>
+            <p>
+              <a href={game.join.group} {...external}>
+                Join the testers’ group
+              </a>
+              , then{" "}
+              <a href={game.join.optIn} {...external}>
+                become a tester on Google Play
+              </a>{" "}
+              with the same Google account.
+            </p>
             <p className="gd-small">
               This is an unofficial fan project, not connected with any shop, organisation or authority shown in it. Many buildings, shop names,
               characters and stories are invented. Map data ©{" "}

@@ -30,6 +30,7 @@
 .gd-second{background:#0c121880;color:#fff;box-shadow:inset 0 0 0 2px #ffffffb3}
 .gd-second:hover{background:#0c1218cc}
 .gd-end .gd-button{margin-top:26px}
+.gd-end h3{margin:40px 0 6px;font-size:1.375rem;line-height:1.2}
 
 .gd-part{max-width:1320px;margin:0 auto;padding:clamp(72px,10vw,136px) var(--pad) 0}
 .gd .gd-part{padding-top:clamp(72px,10vw,136px)}
