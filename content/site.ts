@@ -10,7 +10,8 @@ export type Job = {
 
 export type Project = {
   name: string;
-  repo: string;
+  /** Leave out for private code; the entry then needs a page or a live site. */
+  repo?: string;
   /** The project's own page on this site; its entry opens this instead of the repo. */
   page?: string;
   /** Live site hosted elsewhere; its entry opens this instead of the repo. */
@@ -92,6 +93,14 @@ export const jobs: Job[] = [
 const gh = "https://github.com/1-harshr";
 
 export const projects: Project[] = [
+  {
+    name: "GTE Daltonganj",
+    page: "/gtedaltonganj/",
+    platforms: "Android",
+    description:
+      "An open-world game set in Daltonganj. Walk, cycle or drive an auto past its chowks, railway station and river front.",
+    tools: "Unity, C#",
+  },
   {
     name: "Grasslands Resort",
     repo: `${gh}/grasslandresortWebsite`,
