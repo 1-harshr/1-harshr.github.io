@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { daltonganjwalk } from "@/content/daltonganjwalk";
 import { desicrics } from "@/content/desicrics";
 import { peakbud } from "@/content/peakbud";
 import { profile } from "@/content/site";
@@ -14,6 +15,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
       images: [`${profile.url}${profile.photo.src}`],
     },
-    ...[peakbud.path, peakbud.privacyPath, desicrics.path].map((path) => ({ url: `${profile.url}${path}`, lastModified: new Date() })),
+    ...[peakbud.path, peakbud.privacyPath, desicrics.path, daltonganjwalk.privacyPath].map((path) => ({ url: `${profile.url}${path}`, lastModified: new Date() })),
   ];
 }

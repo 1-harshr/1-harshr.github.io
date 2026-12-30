@@ -1,0 +1,10 @@
+.dw-policy{max-width:760px;padding-bottom:clamp(40px,7vw,80px)}
+.dw-policy h1{margin:clamp(28px,6vw,56px) 0 0;font-family:var(--display);font-weight:900;font-size:clamp(2.4rem,9vw,3.6rem);line-height:1}
+.dw-policy h2{margin:1.8em 0 .5em;font-size:clamp(1.5rem,4vw,1.9rem)}
+.dw-policy p,.dw-policy ul{margin:0 0 1em;font-size:.9rem}
+.dw-policy ul{padding-left:1.4em}
+.dw-policy li{margin-bottom:.4em}
+.dw-policy b{font-weight:600}
+.dw-policy a{overflow-wrap:anywhere}
+.dw-policy .dw-date{margin-top:14px;color:var(--muted);font-size:.8rem}
+.dw-policy .dw-short{margin:28px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:6px}
